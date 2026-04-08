@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap');
+
+@layer utilities {
+  .font-signature {
+    font-family: 'Mrs Saint Delafield', cursive;
+  }
+}
+
+:root {
+  --bg-primary: #050505;
+  --accent-purple: #8b5cf6;
+  --accent-cyan: #06b6d4;
+  --text-dim: #a1a1aa;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-white selection:bg-purple-500/30 overflow-x-hidden;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-2xl border border-white/5 rounded-[2.5rem] transition-all duration-500;
+  }
+  
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-purple-500 to-cyan-400;
+  }
+
+  .italic-text {
+    @apply font-serif italic font-light tracking-tight;
+  }
+
+  /* Custom Buttons */
+  .btn-primary {
+    @apply px-10 py-5 bg-white text-black font-black uppercase tracking-[0.2em] text-[10px] rounded-3xl hover:bg-zinc-200 transition-all active:scale-95 shadow-2xl shadow-white/5;
+  }
+
+  .btn-secondary {
+    @apply px-10 py-5 border border-white/10 text-white font-black uppercase tracking-[0.2em] text-[10px] rounded-3xl hover:bg-white/5 transition-all active:scale-95;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  @apply w-1;
+}
+::-webkit-scrollbar-track {
+  @apply bg-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full hover:bg-purple-500/50 transition-colors;
+}
+
+/* Smooth Entrance */
+.reveal {
+  @apply opacity-0 translate-y-8 transition-all duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)];
+}
+.reveal.active {
+  @apply opacity-100 translate-y-0;
+}
