@@ -2,39 +2,50 @@ import Header from "@/components/common/Header";
 
 const experiences = [
   {
-    company: "Nexus Labs",
-    role: "Senior Full Stack Engineer",
-    period: "2023 - Present",
-    description: "Leading the development of a real-time trading terminal for crypto assets. Implementing high-frequency WebSocket data streams and low-latency UI updates. Specialized in Next.js performance and distributed systems.",
-    tech: ["Next.js", "Go", "Redis", "Kafka", "PostgreSQL"],
+    company: "Shyne Web Solutions",
+    role: "Co-Founder & Tech Lead",
+    period: "2025 - Present",
+    description: "Driving technical innovation, product architecture, and aesthetic direction. Co-founded Shyne to deliver high-end web applications, custom platforms, and AI tools.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
     achievements: [
-        "Reduced latency by 35% using custom hook optimization",
-        "Scaled architecture to handle 10k+ concurrent users",
-        "Mentored junior developers on TypeScript best practices"
-    ]
-  },
-  {
-    company: "Urban Response",
-    role: "Full Stack Developer",
-    period: "2021 - 2023",
-    description: "Architected a cloud-native platform for municipal resource management. Optimized API response times by 40% and improved dashboard loading speed. Built complex data visualization tools for city planners.",
-    tech: ["Node.js", "React", "PostgreSQL", "Docker", "AWS"],
-    achievements: [
-        "Led migration from monolithic to microservices",
-        "Integrated real-time GPS tracking for service vehicles",
-        "Automated deployment pipelines using GitHub Actions"
+        "Co-founded Shyne Web Solutions to ship premium digital solutions.",
+        "Designed high-performance frontend systems and real-time client applications.",
+        "Built interactive custom UI components with Framer Motion for client sites."
     ]
   },
   {
     company: "Freelance",
-    role: "Software Consultant",
-    period: "2019 - 2021",
-    description: "Built several niche platforms for local businesses and experimental open-source tools. Focused on rapid prototyping and user-centric design.",
-    tech: ["Supabase", "React Native", "Tailwind CSS", "Firebase"],
+    role: "Digital Craftsman & Developer",
+    period: "2024 - 2025",
+    description: "Architected bespoke digital solutions while specializing in high-end video editing and graphic design. Delivered tailor-made assets and responsive web designs.",
+    tech: ["Adobe Premiere Pro", "Adobe Photoshop", "React", "Node.js"],
     achievements: [
-        "Delivered 10+ projects within tight deadlines",
-        "Increased client sales by 25% through UX improvements",
-        "Contributed to major open-source UI libraries"
+        "Specialized in Adobe Premiere Pro for high-fidelity video production.",
+        "Delivered custom brand design assets and logo designs for startups.",
+        "Engineered responsive full-stack websites for international clients."
+    ]
+  },
+  {
+    company: "Sri Krishna College of Technology",
+    role: "B.Tech IT Student",
+    period: "2024 - 2028",
+    description: "Pursuing B.Tech in Information Technology. Recognized for exceptional analytical, math, and coding skills.",
+    tech: ["Java", "Data Structures", "Algorithms", "DBMS"],
+    achievements: [
+        "Acquired 'Best Problem Solving Skills' badge inside the department.",
+        "Maintained consistent top grades across technical curriculum modules.",
+        "Led multiple academic coding hackathons and team projects."
+    ]
+  },
+  {
+    company: "Mahatma Montessori School CBSE",
+    role: "H.SC Computer Science Student",
+    period: "Completed May 2024",
+    description: "Finished higher secondary education focusing on computer science, mathematics, and physics.",
+    tech: ["C++", "Python", "Computer Science Foundations"],
+    achievements: [
+        "Excelled in high school coding tournaments and problem solving.",
+        "Completed academic project milestones using programming foundations."
     ]
   }
 ];
@@ -52,11 +63,11 @@ export default function ExperiencePage() {
                 Building <span className="font-serif italic font-light italic-text">Legacy</span> <br /> <span className="gradient-text">One Commit</span> At A Time.
              </h1>
           </header>
-
+ 
           <div className="relative border-l border-white/5 pl-8 md:pl-16 space-y-32 py-8">
              {/* Timeline Accent */}
              <div className="absolute top-0 left-[-1px] w-[2px] h-full bg-gradient-to-b from-accent/50 via-white/5 to-transparent shadow-[0_0_15px_rgba(59,130,246,0.3)]" />
-
+ 
              {experiences.map((exp, i) => (
                 <div key={i} className="relative group">
                    {/* Marker */}
@@ -67,15 +78,15 @@ export default function ExperiencePage() {
                          <h3 className="text-3xl font-black tracking-tight mb-2">{exp.company}</h3>
                          <p className="text-xl font-serif italic text-zinc-400">{exp.role}</p>
                       </div>
-                      <div className="mt-4 md:mt-0 px-4 py-2 glass-card border-white/5 bg-white/5 text-xs font-mono uppercase tracking-widest text-zinc-500">
+                      <div className="mt-4 md:mt-0 px-4 py-2 glass-card border-white/5 bg-white/5 text-xs font-mono uppercase tracking-widest text-zinc-500 whitespace-nowrap">
                          {exp.period}
                       </div>
                    </div>
-
+ 
                    <p className="text-zinc-400 text-lg leading-relaxed mb-8 max-w-2xl font-medium tracking-tight">
                       {exp.description}
                    </p>
-
+ 
                    <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
                       <div>
                          <div className="text-[10px] items-center gap-2 font-mono text-zinc-600 mb-6 uppercase tracking-[0.2em] flex mb-4">
@@ -87,14 +98,14 @@ export default function ExperiencePage() {
                                <li key={j} className="flex gap-4 text-sm text-zinc-500">
                                   <span className="text-accent">→</span>
                                   {ach}
-                               </li>
+                                </li>
                             ))}
                          </ul>
                       </div>
                       <div>
                          <div className="text-[10px] items-center gap-2 font-mono text-zinc-600 mb-6 uppercase tracking-[0.2em] flex mb-4">
-                             <span className="w-1.5 h-[2px] bg-accent-secondary" />
-                             Tech Stack
+                              <span className="w-1.5 h-[2px] bg-accent-secondary" />
+                              Tech Stack
                          </div>
                          <div className="flex flex-wrap gap-2">
                             {exp.tech.map(t => (

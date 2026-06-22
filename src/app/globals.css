@@ -1,9 +1,8 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap');
 
 @layer utilities {
   .font-signature {
-    font-family: 'Mrs Saint Delafield', cursive;
+    font-family: var(--font-signature), cursive;
   }
 }
 

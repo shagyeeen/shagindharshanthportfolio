@@ -35,7 +35,7 @@ const Hero = () => {
             "A designer who <span className="text-white non-italic font-sans font-bold">judges a book by its cover</span>—because if a cover doesn't impress you, what else could?"
           </p>
           <p className="text-[10px] font-mono text-zinc-600 uppercase tracking-widest bg-white/5 py-2.5 px-6 rounded-2xl inline-block border border-white/5">
-            A Part of <a href="https://shyneweb.tech/" target="_blank" rel="noopener noreferrer" className="text-purple-500 font-black hover:text-purple-400 transition-colors uppercase">SHYNE Web Solutions</a>
+            Co-Founder of <a href="https://shyneweb.tech/" target="_blank" rel="noopener noreferrer" className="text-purple-500 font-black hover:text-purple-400 transition-colors uppercase">SHYNE Web Solutions</a>
           </p>
         </div>
 

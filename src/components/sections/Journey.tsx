@@ -57,12 +57,12 @@ const Journey = () => {
       bg: "bg-cyan-500"
     },
     {
-      type: "SHYNE WORKER",
-      title: "Web Developer",
+      type: "CO-FOUNDER",
+      title: "Co-Founder",
       org: "Shyne Web Solutions",
       location: "Shyne Hub",
       date: "2025 — Present",
-      desc: "Driving technical innovation at Shyne into disruptive realities.",
+      desc: "Driving technical innovation and strategic direction at Shyne into disruptive realities.",
       icon: <Rocket size={24} />,
       color: "from-emerald-500/20 to-transparent",
       accent: "text-emerald-400",

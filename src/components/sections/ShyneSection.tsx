@@ -120,7 +120,7 @@ const About = () => {
               <p>
                 Currently a{" "}
                 <a href="#shyne" className="text-purple-400 hover:text-purple-300 font-bold transition-colors underline decoration-purple-500/30 underline-offset-4">
-                  Web Developer at Shyne Web Solutions
+                  Co-Founder of Shyne Web Solutions
                 </a>.
               </p>
             </div>

@@ -55,7 +55,7 @@ const Ideology = () => {
             className="w-full lg:w-[40%] lg:sticky lg:top-32"
           >
             <span className="text-purple-500 font-black tracking-[0.5em] uppercase text-[9px] mb-6 block">
-              Proud to be part of
+              Co-Founder of
             </span>
 
             <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-white italic uppercase leading-none mb-5">
@@ -64,7 +64,7 @@ const Ideology = () => {
             </h2>
 
             <p className="text-zinc-500 text-base leading-relaxed mb-6 font-medium">
-              A creative force and technical collaborator within{" "}
+              Co-Founder and technical force behind{" "}
               <span className="text-white font-bold">Shyne Web Solutions</span>.
               Dedicated to transforming radical concepts into
               high-performance digital realities — bridging design and tech excellence.
@@ -81,8 +81,8 @@ const Ideology = () => {
                 <span className="text-[7px] font-mono text-purple-600 uppercase tracking-widest">yrs</span>
               </div>
               <div>
-                <p className="text-[10px] font-mono text-zinc-600 uppercase tracking-[0.3em] mb-0.5">Worker Since 2025</p>
-                <p className="text-white font-bold text-sm">Web Developer @ Shyne Web Solutions, <span className="text-purple-400">2025 – Present</span></p>
+                <p className="text-[10px] font-mono text-zinc-600 uppercase tracking-[0.3em] mb-0.5">Co-Founder Since 2025</p>
+                <p className="text-white font-bold text-sm">Co-Founder @ Shyne Web Solutions, <span className="text-purple-400">2025 – Present</span></p>
               </div>
             </div>
 
